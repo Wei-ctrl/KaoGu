@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Wei, Developer</title>
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <meta name="description" content="Wei is a student developer who builds small, focused tools, starting with KaoGu, a daily study app.">
+  <meta name="theme-color" content="#ebeae5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121211" media="(prefers-color-scheme: dark)">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=Instrument+Sans:wght@400..600&family=JetBrains+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<!--
+  EDIT ME: every piece of personal copy on this page is plain HTML.
+  Search for "EDIT" comments to find the parts most worth rewriting.
+-->
+
+<a class="skip" href="#work">Skip to work</a>
+
+<header class="site-header">
+  <a class="brand" href="#top" aria-label="Wei, back to top">
+    <span class="key" aria-hidden="true">⌃</span>
+    <span class="brand-name">wei-ctrl</span>
+  </a>
+  <div class="header-actions">
+    <a class="btn btn-ink" href="#contact"><span class="glyph" aria-hidden="true">⌃</span>Say hello</a>
+    <button class="btn btn-line" id="menu-toggle" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+  </div>
+</header>
+
+<nav class="menu" id="menu" aria-label="Main" hidden>
+  <div class="menu-inner">
+    <ul class="menu-list">
+      <li><a href="#work" data-close>Work <kbd class="key">W</kbd></a></li>
+      <li><a href="#services" data-close>What I do <kbd class="key">S</kbd></a></li>
+      <li><a href="#toolbox" data-close>Toolbox <kbd class="key">T</kbd></a></li>
+      <li><a href="#about" data-close>About <kbd class="key">A</kbd></a></li>
+      <li><a href="#contact" data-close>Contact <kbd class="key">C</kbd></a></li>
+    </ul>
+    <p class="menu-foot mono">Press <kbd class="key">?</kbd> anywhere for all shortcuts</p>
+  </div>
+</nav>
+
+<main>
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="top">
+    <div class="wrap">
+      <p class="hero-kicker mono">Student developer · UTC+8</p>
+      <h1 class="wordmark" aria-label="Wei">
+        <span class="l" style="--i:0">W</span><span class="l" style="--i:1">E</span><span class="l" style="--i:2">I</span><span class="hero-key" aria-hidden="true"><span class="hk-sym">⌃</span><span class="hk-label">ctrl</span></span>
+      </h1>
+      <div class="hero-foot">
+        <!-- EDIT: your one-line introduction -->
+        <p class="hero-lede">I build small, focused tools for studying and everyday work, and keep refining them until they feel simple to use.</p>
+        <div class="hero-meta">
+          <p class="status"><span class="dot" aria-hidden="true"></span>Now building <a href="#work">KaoGu</a></p>
+          <p class="hint mono">Press <kbd class="key">?</kbd> for shortcuts</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ STATEMENT (fills in as you scroll) ============ -->
+  <section class="statement" aria-label="Approach">
+    <div class="wrap">
+      <p class="eyebrow mono">Approach</p>
+      <p class="scrub" data-scrub><mark>Good tools get out of the way.</mark> You open them, do <mark>the one thing you came for,</mark> and get back to your day. I build software that works like that, starting with problems from my own studies.</p>
+    </div>
+  </section>
+
+  <!-- ============ TOOLBOX + PRINCIPLES (dark band) ============ -->
+  <section class="band" id="toolbox">
+    <div class="wrap band-grid">
+      <div class="toolbox">
+        <h2 class="h-sm">Toolbox</h2>
+        <ul class="tool-grid">
+          <li><span class="tool-glyph mono">&lt;/&gt;</span><span>HTML</span></li>
+          <li><span class="tool-glyph mono">{ }</span><span>CSS</span></li>
+          <li><span class="tool-glyph mono">js</span><span>JavaScript</span></li>
+          <li><span class="tool-glyph mono">node</span><span>Node.js</span></li>
+          <li><span class="tool-glyph mono">∑</span><span>KaTeX</span></li>
+          <li><span class="tool-glyph mono">git</span><span>Git &amp; GitHub</span></li>
+        </ul>
+      </div>
+
+      <div class="principles" data-carousel>
+        <h2 class="h-sm" id="principles-title">How I work</h2>
+        <div class="car-controls">
+          <button class="icon-btn" type="button" data-prev aria-label="Previous principle">←</button>
+          <button class="icon-btn" type="button" data-next aria-label="Next principle">→</button>
+          <span class="car-count mono" aria-live="polite"><span data-current>01</span>/<span data-total>03</span></span>
+        </div>
+        <div class="car-track" aria-hidden="true"><span class="car-bar" data-bar></span></div>
+        <div class="car-slides" aria-labelledby="principles-title">
+          <article class="slide is-active">
+            <h3>One question per screen.</h3>
+            <p>KaoGu shows a single multiple-choice question at a time, so the only decision on screen is the one that matters right now.</p>
+          </article>
+          <article class="slide">
+            <h3>Hands stay on the keys.</h3>
+            <p>A–D or 1–4 to answer, Enter for the next question, Esc to go back. Every common action has a key, including on this site.</p>
+          </article>
+          <article class="slide">
+            <h3>Check the work before it ships.</h3>
+            <p>Every new question set runs through a validator: 20 questions, options A to D, an explanation for each, no repeated stems, and no answer letter used more than 40% of the time.</p>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHAT I DO ============ -->
+  <section class="services" id="services">
+    <div class="wrap services-grid">
+      <div>
+        <h2 class="h-sm">What I do</h2>
+        <ul class="svc-list" role="tablist" aria-label="Services">
+          <li><button class="svc is-active" type="button" role="tab" aria-selected="true" aria-controls="svc-panel" data-svc="0"><span>Interface design</span></button></li>
+          <li><button class="svc" type="button" role="tab" aria-selected="false" aria-controls="svc-panel" data-svc="1"><span>Front-end development</span></button></li>
+          <li><button class="svc" type="button" role="tab" aria-selected="false" aria-controls="svc-panel" data-svc="2"><span>Study tools</span></button></li>
+          <li><button class="svc" type="button" role="tab" aria-selected="false" aria-controls="svc-panel" data-svc="3"><span>Automation</span></button></li>
+          <li><button class="svc" type="button" role="tab" aria-selected="false" aria-controls="svc-panel" data-svc="4"><span>Content pipelines</span></button></li>
+        </ul>
+      </div>
+
+      <div class="svc-preview" id="svc-panel" role="tabpanel">
+        <!-- 0: Interface design -->
+        <figure class="pv is-active" data-pv="0">
+          <div class="pv-art pv-wire" aria-hidden="true">
+            <span class="w-bar"></span>
+            <span class="w-title"></span>
+            <span class="w-line"></span><span class="w-line short"></span>
+            <span class="w-opt"></span><span class="w-opt on"></span><span class="w-opt"></span><span class="w-opt"></span>
+          </div>
+          <figcaption>Layouts with one clear job per screen. Black and white first, colour only when it carries meaning.</figcaption>
+        </figure>
+        <!-- 1: Front-end -->
+        <figure class="pv" data-pv="1">
+          <pre class="pv-art pv-code mono" aria-hidden="true"><span class="c">// no framework, no build step</span>
+document.addEventListener(<span class="s">"keydown"</span>, e =&gt; {
+  <span class="k">if</span> (<span class="s">"ABCD"</span>.includes(e.key.toUpperCase()))
+    answer(e.key.toUpperCase());
+  <span class="k">if</span> (e.key === <span class="s">"Enter"</span>) next();
+});</pre>
+          <figcaption>Plain HTML, CSS and JavaScript. Fast to load, easy to read, nothing to install.</figcaption>
+        </figure>
+        <!-- 2: Study tools -->
+        <figure class="pv" data-pv="2">
+          <div class="pv-art pv-quiz" aria-hidden="true">
+            <p class="q-head mono"><span>Chemistry</span><span>7 / 20</span></p>
+            <p class="q-stem">Which of these is an element?</p>
+            <ol class="q-opts">
+              <li><kbd>A</kbd>Water</li>
+              <li><kbd>B</kbd>Table salt</li>
+              <li class="ok"><kbd>C</kbd>Oxygen</li>
+              <li><kbd>D</kbd>Carbon dioxide</li>
+            </ol>
+          </div>
+          <figcaption>Daily practice that fits in a short break: 20 questions, instant feedback, an explanation for every answer.</figcaption>
+        </figure>
+        <!-- 3: Automation -->
+        <figure class="pv" data-pv="3">
+          <pre class="pv-art pv-term mono" aria-hidden="true"><span class="p">$</span> node scripts/check-daily.js chemistry
+<span class="ok">✓</span> 20 questions, options A–D
+<span class="ok">✓</span> every question has an explanation
+<span class="ok">✓</span> no repeated stems across days
+<span class="ok">✓</span> no answer letter over 40%</pre>
+          <figcaption>Small scripts that check the boring things, so mistakes are caught before anyone sees them.</figcaption>
+        </figure>
+        <!-- 4: Content pipelines -->
+        <figure class="pv" data-pv="4">
+          <div class="pv-art pv-week" aria-hidden="true">
+            <span></span><b class="mono">M</b><b class="mono">T</b><b class="mono">W</b><b class="mono">T</b><b class="mono">F</b><b class="mono">S</b><b class="mono">S</b>
+            <i class="mono">Chem</i><u></u><u></u><u></u><u></u><u></u><u></u><u></u>
+            <i class="mono">Gram</i><u></u><u></u><u></u><u></u><u></u><u></u><u></u>
+            <i class="mono">Text</i><u></u><u></u><u></u><u></u><u></u><u></u><u></u>
+            <i class="mono">Math</i><u></u><s></s><s></s><s></s><s></s><s></s><s></s>
+          </div>
+          <figcaption>A weekly routine that writes next week's sets in one batch, validates them and ships them in a single commit.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SELECTED WORK ============ -->
+  <section class="work" id="work">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="h-lg">Selected work</h2>
+        <p class="section-note">Three projects, all in daily use.</p>
+      </div>
+
+      <!-- Project 1 -->
+      <article class="case">
+        <div class="case-media media-app" aria-hidden="true">
+          <div class="app-shot">
+            <p class="as-top"><b>KaoGu</b><span>← Subjects</span></p>
+            <p class="as-head mono"><span>English Grammar</span><span>12 / 20</span></p>
+            <p class="as-chapter mono">Past continuous</p>
+            <p class="as-stem">She ___ when the phone rang.</p>
+            <ol class="as-opts">
+              <li><kbd>A</kbd>sleeps</li>
+              <li class="ok"><kbd>B</kbd>was sleeping</li>
+              <li><kbd>C</kbd>has slept</li>
+              <li><kbd>D</kbd>is sleeping</li>
+            </ol>
+          </div>
+        </div>
+        <div class="case-body">
+          <header class="case-head">
+            <h3>KaoGu</h3>
+            <a class="btn btn-line" href="https://github.com/wei-ctrl/kaogu">View code <span aria-hidden="true">↗</span></a>
+          </header>
+          <p>A minimalist, black-and-white study app. Pick a subject and answer one multiple-choice question at a time, 20 a day, with an explanation after every answer.</p>
+          <p>It runs as a static site with no build step, renders maths with KaTeX, and opens the newest set at midnight Taiwan time.</p>
+          <div class="marquee" data-marquee>
+            <ul class="chips">
+              <li><b>6</b>Subjects</li>
+              <li><b>20</b>Questions a day</li>
+              <li><b>A–D</b>Answer from the keyboard</li>
+              <li><b>00:00</b>New set, Taiwan time</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 2 -->
+      <article class="case">
+        <div class="case-media media-term" aria-hidden="true">
+          <div class="term">
+            <p class="term-bar"><i></i><i></i><i></i><span class="mono">weekly-routine</span></p>
+<pre class="mono"><span class="p">$</span> node scripts/missing-days.js
+chemistry        7 days missing
+english-grammar  7 days missing
+english-text     7 days missing
+maths            1 paper missing
+
+<span class="p">$</span> node scripts/add-day.js chemistry …
+<span class="ok">✓</span> valid, added to index
+<span class="p">$</span> git commit -m "Add weekly question sets"</pre>
+          </div>
+        </div>
+        <div class="case-body">
+          <header class="case-head">
+            <h3>Weekly question pipeline</h3>
+            <a class="btn btn-line" href="https://github.com/wei-ctrl/kaogu/tree/main/scripts">View scripts <span aria-hidden="true">↗</span></a>
+          </header>
+          <p>Every Sunday evening a scheduled run finds the days missing from the coming week, writes a set for each subject, validates it, and pushes the whole week in one commit.</p>
+          <p>The validator is strict on purpose: it rejects a set with a missing explanation, a repeated question, or answers that lean too hard on one letter.</p>
+          <div class="marquee" data-marquee>
+            <ul class="chips">
+              <li><b>176</b>Question sets so far</li>
+              <li><b>3,660</b>Questions written</li>
+              <li><b>≤40%</b>Share of any one answer letter</li>
+              <li><b>Sun</b>One commit per week</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+
+      <!-- Project 3 -->
+      <article class="case">
+        <div class="case-media media-site" aria-hidden="true">
+          <div class="mini-site">
+            <p class="ms-top"><span class="key">⌃</span><span class="ms-btns"><i></i><i class="line"></i></span></p>
+            <p class="ms-mark">WEI<span class="ms-key"></span></p>
+            <p class="ms-lines"><i></i><i></i></p>
+          </div>
+        </div>
+        <div class="case-body">
+          <header class="case-head">
+            <h3>This portfolio</h3>
+            <a class="btn btn-line" href="https://github.com/wei-ctrl/kaogu/tree/main/portfolio">View code <span aria-hidden="true">↗</span></a>
+          </header>
+          <p>Three hand-written files: one HTML page, one stylesheet and one script. The paper grain is an SVG filter, the project images are drawn in CSS, and the whole site can be driven from the keyboard.</p>
+          <p>It follows your system's light or dark setting, and switches on <kbd class="key">D</kbd>.</p>
+          <div class="marquee" data-marquee>
+            <ul class="chips">
+              <li><b>0</b>Build steps</li>
+              <li><b>3</b>Files</li>
+              <li><b>2</b>Themes, light and dark</li>
+              <li><b>?</b>Press for shortcuts</li>
+            </ul>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <!-- EDIT: swap this block for <img class="portrait" src="me.jpg" alt="Portrait of Wei"> -->
+      <div class="portrait" aria-hidden="true">
+        <span class="portrait-key"><span class="hk-sym">⌃</span><span class="hk-label">wei</span></span>
+      </div>
+      <div class="about-body">
+        <h2 class="about-name">Wei</h2>
+        <p class="role mono">Student · Designer &amp; developer</p>
+        <!-- EDIT: your story -->
+        <p>I'm a student who builds the tools I wish I had. KaoGu started as a way to practise for exams and grew into a daily study app with a weekly question pipeline behind it.</p>
+        <p>I like plain HTML, fast pages, and interfaces you can drive from the keyboard. I care about the small details that make a tool feel calm to use.</p>
+        <dl class="facts">
+          <div><dt class="mono">Time zone</dt><dd>UTC+8, Taiwan</dd></div>
+          <div><dt class="mono">Works with</dt><dd>HTML, CSS, JavaScript, Node.js</dd></div>
+          <div><dt class="mono">Currently</dt><dd>Shipping a new KaoGu set every day</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CTA ============ -->
+  <section class="cta" id="contact">
+    <div class="wrap">
+      <h2 class="cta-title">Have a problem that needs <mark data-mark>a small, sharp tool?</mark> Let's build it.</h2>
+      <a class="btn btn-ink btn-lg" href="https://github.com/wei-ctrl"><span class="glyph" aria-hidden="true">⌃</span>Find me on GitHub</a>
+    </div>
+  </section>
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <ul class="footer-links">
+        <li><a href="https://github.com/wei-ctrl">GitHub</a></li>
+        <li><a href="https://github.com/wei-ctrl/kaogu">KaoGu</a></li>
+        <li><button type="button" class="linkish" data-open-shortcuts>Shortcuts</button></li>
+      </ul>
+      <a class="to-top" href="#top" aria-label="Back to top">↑</a>
+    </div>
+    <div class="footer-mid">
+      <p>Thanks for reading. If you have an idea, a question, or a bug to report in KaoGu, I'd like to hear it.</p>
+      <a class="footer-big" href="https://github.com/wei-ctrl">github.com/wei-ctrl</a>
+    </div>
+    <p class="footer-legal mono">© 2026 Wei · Hand-written HTML, CSS and JS</p>
+  </div>
+  <div class="footer-wordmark" aria-hidden="true">WEI<span class="fw-key"><span>⌃</span></span>CTRL</div>
+</footer>
+
+<dialog class="shortcuts" id="shortcuts" aria-labelledby="sc-title">
+  <div class="sc-inner">
+    <h2 id="sc-title" class="h-sm">Keyboard shortcuts</h2>
+    <dl class="sc-list">
+      <div><dt><kbd class="key">W</kbd></dt><dd>Selected work</dd></div>
+      <div><dt><kbd class="key">S</kbd></dt><dd>What I do</dd></div>
+      <div><dt><kbd class="key">T</kbd></dt><dd>Toolbox</dd></div>
+      <div><dt><kbd class="key">A</kbd></dt><dd>About</dd></div>
+      <div><dt><kbd class="key">C</kbd></dt><dd>Contact</dd></div>
+      <div><dt><kbd class="key">M</kbd></dt><dd>Open or close the menu</dd></div>
+      <div><dt><kbd class="key">D</kbd></dt><dd>Switch light and dark</dd></div>
+      <div><dt><kbd class="key">↑</kbd></dt><dd>Back to top (Shift + ↑)</dd></div>
+      <div><dt><kbd class="key">Esc</kbd></dt><dd>Close this panel</dd></div>
+    </dl>
+    <button class="btn btn-ink" type="button" data-close-shortcuts>Close</button>
+  </div>
+</dialog>
+
+<script src="script.js"></script>
+</body>
+</html>
